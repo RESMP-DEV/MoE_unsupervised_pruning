@@ -6,3 +6,6 @@ pruned_result/DeepSeek-V2-Lite/sample_1000/MathInstruct_expert_output_hidden/
 *.log
 *.ipynb
 .DS_Store
+
+# Local semantic-search index
+.sindexer/
